@@ -1,0 +1,8 @@
+title: "SDLC Guide"
+description: "Single-page guide to the Software Development Life Cycle (SDLC) with tooling and recommended stacks."
+markdown: kramdown
+permalink: pretty
+theme: minima
+exclude:
+  - README.md
+

@@ -1,0 +1,39 @@
+<svg class="diagram" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">SDLC Cycle</title>
+  <desc id="desc">Circular flow from Requirements to Maintenance</desc>
+  <defs>
+    <style>
+      .ring { fill: none; stroke: currentColor; stroke-width: 14; opacity: 0.15; }
+      .arrow { fill: currentColor; opacity: 0.85; }
+      .label { font: 14px/1.4 "Inter", "Segoe UI", system-ui, sans-serif; fill: currentColor; text-anchor: middle; }
+    </style>
+  </defs>
+  <circle class="ring" cx="160" cy="160" r="115"/>
+  <g>
+    <path class="arrow" d="M160 38l10 28h-20z"/>
+    <text class="label" x="160" y="30">Requirements</text>
+  </g>
+  <g transform="rotate(60 160 160)">
+    <path class="arrow" d="M160 38l10 28h-20z"/>
+    <text class="label" x="160" y="30">Design</text>
+  </g>
+  <g transform="rotate(120 160 160)">
+    <path class="arrow" d="M160 38l10 28h-20z"/>
+    <text class="label" x="160" y="30">Development</text>
+  </g>
+  <g transform="rotate(180 160 160)">
+    <path class="arrow" d="M160 38l10 28h-20z"/>
+    <text class="label" x="160" y="30">Testing</text>
+  </g>
+  <g transform="rotate(240 160 160)">
+    <path class="arrow" d="M160 38l10 28h-20z"/>
+    <text class="label" x="160" y="30">Deployment</text>
+  </g>
+  <g transform="rotate(300 160 160)">
+    <path class="arrow" d="M160 38l10 28h-20z"/>
+    <text class="label" x="160" y="30">Maintenance</text>
+  </g>
+  <circle cx="160" cy="160" r="55" fill="none" stroke="currentColor" stroke-width="2" opacity="0.35"/>
+  <text class="label" x="160" y="165">Iterate</text>
+</svg>
+

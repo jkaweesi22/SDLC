@@ -1,0 +1,36 @@
+<svg class="diagram" viewBox="0 0 520 140" role="img" aria-labelledby="milestones-title milestones-desc">
+  <title id="milestones-title">Milestone Mapping</title>
+  <desc id="milestones-desc">Prototype to System Design, MVP to Implementation, GA to Deployment</desc>
+  <defs>
+    <style>
+      .box { fill: none; stroke: currentColor; stroke-width: 2; rx: 8; ry: 8; }
+      .label { font: 14px/1.4 "Inter", "Segoe UI", system-ui, sans-serif; fill: currentColor; text-anchor: middle; }
+      .arrow { stroke: currentColor; stroke-width: 2.5; fill: none; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="currentColor"/>
+    </marker>
+  </defs>
+  <g>
+    <rect class="box" x="20" y="20" width="120" height="40" rx="8" ry="8"/>
+    <text class="label" x="80" y="47">Prototype</text>
+    <line class="arrow" x1="140" y1="40" x2="240" y2="40"/>
+    <rect class="box" x="240" y="20" width="140" height="40"/>
+    <text class="label" x="310" y="47">System Design</text>
+  </g>
+  <g transform="translate(0 45)">
+    <rect class="box" x="20" y="20" width="120" height="40"/>
+    <text class="label" x="80" y="47">MVP</text>
+    <line class="arrow" x1="140" y1="40" x2="240" y2="40"/>
+    <rect class="box" x="240" y="20" width="140" height="40"/>
+    <text class="label" x="310" y="47">Implementation</text>
+  </g>
+  <g transform="translate(0 90)">
+    <rect class="box" x="20" y="20" width="120" height="40"/>
+    <text class="label" x="80" y="47">GA</text>
+    <line class="arrow" x1="140" y1="40" x2="240" y2="40"/>
+    <rect class="box" x="240" y="20" width="140" height="40"/>
+    <text class="label" x="310" y="47">Deployment</text>
+  </g>
+</svg>
+
